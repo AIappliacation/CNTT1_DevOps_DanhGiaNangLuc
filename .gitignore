@@ -8,3 +8,7 @@ build/
 .vscode/
 .DS_Store
 *.log
+
+# Environment files may contain secrets; keep only example files tracked.
+.env*
+!.env.example
